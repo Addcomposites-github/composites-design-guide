@@ -5,7 +5,7 @@ tags: ["resources", "CMH-17", "ESDU", "databases", "open-source", "reference"]
 difficulty: "beginner"
 related: ["addstack.md", "elamx2.md", "compositesai.md"]
 tools: []
-last_updated: "2026-02"
+last_updated: "2026-12"
 ---
 
 # Other Free Composites Resources
@@ -45,6 +45,12 @@ Search NTRS for "composite" plus your topic of interest.
 ### ABAQUS Student Edition
 
 A free student edition of ABAQUS is available — a general-purpose finite element analysis (FEA) package widely used for composite structural analysis. The student edition has model-size limits but is sufficient for learning composite FEA modelling.
+
+### AgentFEM (Reading a Repair Simulation)
+
+[AgentFEM](https://github.com/haoming-luo/agentfem) is an open-source finite element platform built on FEniCSx. Its [four-point bending example](https://github.com/haoming-luo/agentfem/releases/tag/v0.5.4) shows a composite plate with a circular repair patch. The darker bands around the patch indicate higher values of a fibre tensile damage variable. They are not a photograph of cracks or a measurement of debonding at the adhesive interface.
+
+The example illustrates two different checks. After changing the solver, the developers compared the saved field arrays byte for byte. That checks whether the optimisation changed the recorded results. To assess whether the model represents a physical test, you would also need to examine the effect of mass scaling and loading rate, and compare predicted forces and damage locations with measurements. The figure and [comparison protocol](https://github.com/haoming-luo/agentfem/blob/v0.5.4/docs/internal/portable_explicit_performance.md#installed-comparison--2026-12-16) are public; the complete repair model inputs are not.
 
 ### OpenFOAM (for Resin Flow Simulation)
 
